@@ -1,0 +1,51 @@
+# ==============================================================================
+# REGRA CRÍTICA DE PRIVACIDADE (LGPD) — Visualizador Urológico 3D
+# Bloqueia exames médicos, volumes, cenas clínicas e malhas de pacientes reais.
+# ==============================================================================
+
+# Imagens e exames médicos
+*.dcm
+*.DCM
+*.dicom
+*.nii
+*.nii.gz
+*.nrrd
+*.nhdr
+*.seg.nrrd
+
+# Cenas e malhas 3D
+*.mrb
+*.mrml
+*.stl
+*.STL
+*.glb
+*.GLB
+*.gltf
+*.obj
+*.ply
+*.vtk
+*.vtp
+*.vti
+
+# Exceção explícita apenas para malhas fictícias/sintéticas em demo/
+!demo/*.glb
+!demo/*.stl
+
+# Pastas locais de casos e exportações
+casos/
+Casos/
+pacientes/
+export/
+Export_3D/
+output/
+tmp/
+
+# Arquivos de sistema e Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
